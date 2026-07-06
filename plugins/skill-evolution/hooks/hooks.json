@@ -1,0 +1,17 @@
+{
+  "description": "skill-evolution: 학습 스킬의 성공/실패 outcome을 Stop에서 수집(GEPA reward 신호). 순수 recorder — Stop 결정에 관여하지 않음.",
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/capture-outcome.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

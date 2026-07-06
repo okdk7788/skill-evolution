@@ -1,0 +1,22 @@
+{
+  "name": "skill-evolution",
+  "owner": {
+    "name": "local"
+  },
+  "metadata": {
+    "description": "Companion to self-improving-skills: adds Hermes GEPA-style measured evolution — success/failure outcome telemetry + reflective skill optimization."
+  },
+  "plugins": [
+    {
+      "name": "skill-evolution",
+      "source": "./plugins/skill-evolution",
+      "description": "학습 스킬의 성공/실패 outcome을 수집하고, 실패 트레이스 기반으로 SKILL.md를 반영·변이·평가·선별해 진화시킨다 (Hermes self-evolution의 측정 기반 최적화 축).",
+      "version": "0.1.0",
+      "author": {
+        "name": "local"
+      },
+      "license": "MIT",
+      "category": "development"
+    }
+  ]
+}

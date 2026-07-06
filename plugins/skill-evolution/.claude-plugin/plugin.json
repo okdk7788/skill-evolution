@@ -1,0 +1,17 @@
+{
+  "name": "skill-evolution",
+  "version": "0.1.0",
+  "description": "self-improving-skills 컴패니언. 학습 스킬의 성공/실패 outcome(GEPA reward 신호)을 Stop 훅에서 수집하고, /optimize-skill 로 실패 트레이스 기반 반영 최적화를 수행한다. Hermes self-evolution의 '측정 기반 진화' 축을 이식.",
+  "author": {
+    "name": "local"
+  },
+  "license": "MIT",
+  "keywords": [
+    "self-evolution",
+    "skills",
+    "gepa",
+    "optimization",
+    "outcome-telemetry",
+    "hermes"
+  ]
+}
